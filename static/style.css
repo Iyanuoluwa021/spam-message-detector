@@ -1,0 +1,15 @@
+body.dark-mode {
+    background: #121212 !important;
+    color: #f1f1f1;
+}
+body.dark-mode .card {
+    background: #1e1e1e;
+    color: #f1f1f1;
+}
+body.dark-mode .alert {
+    color: #f1f1f1;
+}
+body.dark-mode .btn-outline-secondary {
+    color: #f1f1f1;
+    border-color: #f1f1f1;
+}
